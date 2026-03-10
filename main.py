@@ -34,6 +34,7 @@ def main():
             
         screen.fill("black")
         updatable.update(dt)
+        p1.shooting_cooldown -= dt
         for asteroid in asteroids:
             if asteroid.collides_with(p1):
                 log_event("player_hit")
